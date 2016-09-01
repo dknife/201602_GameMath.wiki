@@ -25,25 +25,25 @@
 #### 강의 노트 
 
 [강의 1 - 강의 소개]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
 
 [강의 2 - 벡터 기초]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec2_vector.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec2_vector.pdf)
 
 [강의 3 - 벡터 연산]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
 
 [강의 4 - 행렬]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_matrix.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec4_matrix.pdf)
 
 [강의 5 - 변환]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec5_Transform.pdf)
 
 [강의 6 - 사원수(quaternions)]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec6_Quaternion.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec6_Quaternion.pdf)
 
 [강의 7 - 조명]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec7_Lighting.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec7_Lighting.pdf)
 
 [강의 8 - 충돌의 감지]
 
