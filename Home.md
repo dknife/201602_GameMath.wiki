@@ -31,10 +31,10 @@
 (https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec2_Vector.pdf)
 
 [강의 3 - 벡터 연산]
-(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec3_VectorOperations.pdf)
 
 [강의 4 - 행렬]
-(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec4_matrix.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec4_Matrix.pdf)
 
 [강의 5 - 변환]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec5_Transform.pdf)
