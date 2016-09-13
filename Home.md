@@ -28,7 +28,7 @@
 (https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
 
 [강의 2 - 벡터 기초]
-(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec2_vector.pdf)
+(https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec2_Vector.pdf)
 
 [강의 3 - 벡터 연산]
 (https://github.com/dknife/201602_GameMath/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
