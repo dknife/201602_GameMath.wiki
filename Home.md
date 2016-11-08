@@ -32,6 +32,10 @@
 
 수시 6: 중간고사 문제 다시 풀기 (20점)
 
+-----------------------------------------
+
+[게임수학 구현 코드]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/GameMath/GameMath)
 
 #### 강의 노트 
 
